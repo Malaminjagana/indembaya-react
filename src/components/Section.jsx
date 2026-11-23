@@ -56,21 +56,9 @@ function Section() {
         
         <li>Balance: 10,250 GMD</li>
         <li> Ramadan Spending 20,500: Dallas</li> <br />
-        <h1>2026  reminder Balance: 25,750 GMD</h1>
-        <h2> KAKO spending the reminder 1.600 gmd will be take from the 2026 amount </h2>
+        
 
-        <li>Foil for the Tracktor 2 Gallon of 20L each 2.300 Gmdx2=4.600 Gmd</li>
-        <li>Farming maschines 1.150 gmd</li>
-        <li> N.P.K 18 Back each 1.200 Gmd x 18 = 21.600 Gmd</li>
-      
-        <li>All in total:27.350 Gmd </li>
-
-
-             
-
-
-
-    
+    <h1>2026  reminder Balance: 25,750 GMD</h1>
        
         <h1>Group A 2026 </h1>
         <li>Ali Mamane Jagana (2026) 500$ ❌</li>
@@ -81,14 +69,28 @@ function Section() {
         <li>Malamin Essa Jagana (2026) 500€ ❌</li>
         <li>Malamin Ali Jagana (2026) 500$ ❌</li>
         <li>Lassa kinda Jagana (2026) 500€ ❌</li>
-        <li> reminding totally:79.736</li>
+        <li> <strong>reminding totally:107.086 GMD</strong></li>
+        
+        <h2> KAKO spending the reminder 1.600 gmd will be take from the 2026 amount </h2>
+
+        <li>Foil for the Tracktor 2 Gallon of 20L each 2.300 Gmdx2=4.600 Gmd</li>
+        <li>Farming maschines 1.150 gmd</li>
+        <li> N.P.K 18 Back each 1.200 Gmd x 18 = 21.600 Gmd</li>
+      
+        <li>All in total:27.350 Gmd </li>
+
+        <li> Rice: 24 (bags)  @ 1,800  Dallas each totall: 43.200 GMD  </li>
+        <li>  Mate 30.300 GMD</li>
+        <li>Balance:5.804 GMD</li>
+
+
       
       
 
                  
 
-        <h1>Group B 2026</h1>
-         <li>Banuma Jagana (2024/2025)  <strong>he is sick </strong>May Allah grant him a speedy recovery, ease his pain, and bless him with good health. Ameen. </li>
+
+         <p>Banuma Jagana (2024/2025)  <strong>he is sick </strong>May Allah grant him a speedy recovery, ease his pain, and bless him with good health. Ameen. </p>
         <li> Bacary Numa Jagana (2026) 500€ ❌</li>
         <li>Malamin Tabia Jagana (2026) 500€ ❌</li>
         <li>Ansuma Hatu Jagana (2026) 500€ ❌</li>
