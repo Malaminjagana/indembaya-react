@@ -1,6 +1,6 @@
 
 
-Whenever i finish working:
+Deploying 
 
 git add .
 git commit -m "your message"

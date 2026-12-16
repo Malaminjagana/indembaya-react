@@ -65,7 +65,7 @@ function Section() {
         <li>Sulayman Janjume Jagana (2026) 500€ ✅ 42.000GMD</li>
         <li>Bacary Hatou Jagana (2026) 500€ ✅ 39.336,19GMD</li>
         <li>Papa Maleme Jagana (2026) 500$ ❌</li>
-        <li>Baseru Tabia Jagana (2026) 500€ ❌</li>
+        <li>Baseru Tabia Jagana (2026) 500€ ✅ 48.000GMD</li>
         <li>Malamin Essa Jagana (2026) 500€ ❌</li>
         <li>Malamin Ali Jagana (2026) 500$ ❌</li>
         <li>Lassa kinda Jagana (2026) 500€ ❌</li>
@@ -81,7 +81,7 @@ function Section() {
 
         <li> Rice: 24 (bags)  @ 1,800  Dallas each totall: 43.200 GMD  </li>
         <li>  Mate 30.300 GMD</li>
-        <li>Balance:5.804 GMD</li>
+        <h1>Remaining Balance:53.804 GMD</h1>
 
 
       
